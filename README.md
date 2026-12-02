@@ -44,3 +44,6 @@ On phones, Menu opens a drawer and the scene selector changes views. Details, Co
 Run the responsive/circuit checks with `python -X utf8 tests/mobile_circuit_check.py`. These tests use emulated touch viewports, not a physical handset.
 
 Wokwi Elements source and license: https://github.com/wokwi/wokwi-elements .
+
+## Browser updates
+For a release, update version labels and run `node scripts/stamp-release.mjs 1.4.2` with the new version before committing. The script versions every local module import and top-level stylesheet/script URL and regenerates the offline manifest. New service workers clear old asset caches without deleting IndexedDB or preferences. Existing loaded tabs keep their running code until reloaded. A notice offers reload when a later worker activates. `?scene=soil` opens the underground scene directly.

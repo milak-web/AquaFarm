@@ -22,3 +22,6 @@ Replaced simplified 3D electronics with a movable Wokwi Elements circuit workspa
 
 ## 1.4.1
 Replaced the soil wetness ellipse with clipped, smoothly blended earth-color shading under the ground. Dry cracks fade as moisture rises; added a dry/moist/wet legend. Moisture controls keep inspector readings synchronized while focused.
+
+## 1.4.2
+Added versioned asset URLs throughout the module graph to bypass older browser HTTP caches. Service worker removes obsolete AquaFarm caches, preserves stored farm data, and supports offline navigation with query URLs. Added update notices, visible build identifier, and a direct soil-scene link.
