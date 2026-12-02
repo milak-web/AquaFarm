@@ -1,4 +1,6 @@
 # AquaFarm
+
+[Open AquaFarm](https://milak-web.github.io/AquaFarm/) · [Source repository](https://github.com/milak-web/AquaFarm)
 Every Drop Matters. Every Crop Counts.
 
 Static browser-only university prototype. No backend, API key, CDN, build step, or hosted database. JavaScript modules share a deterministic intelligence engine. IndexedDB stores the farm; a service worker caches assets after the first visit.
