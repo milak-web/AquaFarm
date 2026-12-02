@@ -13,3 +13,5 @@ GitHub release preparation: account access verified, repository name AquaFarm av
 About section now includes direct links to the live site and GitHub repository.
 
 1.4: Official Wokwi Elements component drawings are integrated locally. This is a circuit visualization/editor connected to the software farm model, not actual ESP32 firmware execution. All displayed wires are illustrative; no claim of electrical or Wokwi firmware verification. Phone layouts have a collapsible drawer and details/control/view sheets. Circuit component layout is stored separately from farm data.
+
+Soil cutaway now represents moisture through ground shading, with no floating ellipse. Shading is an illustrative rendering of the shared zone moisture; spatial detail is not a depth-based hydrology model.

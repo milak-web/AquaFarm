@@ -24,3 +24,5 @@ Repository: https://github.com/milak-web/AquaFarm . Site: https://milak-web.gith
 These are Chromium viewport/touch emulation checks, not tests on a physical phone. Wokwi visuals are locally bundled and not firmware emulation. No electrical correctness certification, Wokwi firmware execution, arbitrary rewiring or physical deployment was tested.
 
 Public GitHub Pages verification after the 1.4 release: HTTP 200; touch-sized 390x844 layout, Wokwi component/wire rendering, fit/focus, collapsible controls, simulation step, Arabic switch, drawer navigation to analytics, and no horizontal overflow or browser page errors passed. Screenshot: public-mobile-wokwi.png.
+
+1.4.1: `python tests/soil_visual_check.py` passed no-bubble and soil-boundary clipping checks, 384 shading cells, irrigation-driven color/probe changes, disappearing dry cracks, desktop/mobile width and zero browser errors. Dry/wet desktop screenshots visually inspected. All 11 engine tests passed.

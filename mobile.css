@@ -31,3 +31,5 @@ html[dir=rtl] .circuit-scene{inset:120px 24px 135px 320px}html[dir=rtl] .part-ha
 
 @media(max-width:760px), (max-height:520px) and (pointer:coarse){.circuit-caption .circuit-touch-hint{display:block!important}.circuit-toolbar>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;width:100%}.circuit-toolbar button{white-space:normal;min-height:44px;padding:6px 4px;font-size:12px;line-height:1.35}.parts-tray{top:165px}.circuit-caption{gap:4px}}
 @media(max-height:520px) and (pointer:coarse){.circuit-toolbar>div{display:flex;overflow-x:auto}.circuit-toolbar strong{display:none}.circuit-toolbar button{flex-shrink:0;white-space:nowrap;padding:7px 10px}.circuit-caption{display:none}.parts-tray{top:65px}}
+
+.soil-legend{display:flex;flex-wrap:wrap;gap:18px;margin:6px 0 12px;font-size:12px;color:#bfcdb8}.soil-legend span{display:inline-flex;align-items:center;gap:7px}.soil-legend i{width:17px;height:12px;border-radius:3px;border:1px solid #b9b29666}.dry-swatch{background:#b18f5f}.moist-swatch{background:#806c4e}.wet-swatch{background:#3e3629}@media(max-width:760px){.soil-legend{gap:12px;font-size:12px;margin:0 0 8px}}

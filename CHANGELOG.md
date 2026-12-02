@@ -19,3 +19,6 @@ Added live website and source repository links at the top of About AquaFarm, wit
 
 ## 1.4.0
 Replaced simplified 3D electronics with a movable Wokwi Elements circuit workspace, pin-attached signal/power wires, component removal/restoration, local layout persistence, zoom/fit/focus and state-linked sensor knobs/OLED/indicator. Added illustrative ECHO divider and LED resistor. Rebuilt mobile navigation as a drawer and collapsible scene sheets; added phone scene selector, touch zoom, and reduced mobile rendering cost. Expanded Arabic translations.
+
+## 1.4.1
+Replaced the soil wetness ellipse with clipped, smoothly blended earth-color shading under the ground. Dry cracks fade as moisture rises; added a dry/moist/wet legend. Moisture controls keep inspector readings synchronized while focused.
