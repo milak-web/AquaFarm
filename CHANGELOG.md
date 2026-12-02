@@ -1,0 +1,16 @@
+# Changelog
+
+## 1.0.0
+Initial static dashboard, shared intelligence engine, IndexedDB state, offline cache, editable zones, controls, scenarios, reports and comparison tests.
+
+## 1.1.0
+Replaced overview and farm pages with an orbitable 3D ecosystem, locally bundled Three.js, interactive ESP32 hardware scene, animated connections and scene-based controls.
+
+## 1.2.0
+Preserve the WebGL renderer across simulation ticks to remove recreation flashes. Smooth camera orbit, zoom and preset transitions; add panning and five fixed viewpoints. Add 2D root-zone cutaway, live probe readings, irrigation pulse and wetting/drying animation. Cache static shadows and stop 3D drawing while in soil view. Limit manual water delivery to target soil storage.
+
+## 1.3.0
+Added Arabic/English switching with locally saved preference, RTL layouts, translated 3D labels, component explanations, soil scene, management pages, accessibility labels and alerts. Language changes preserve canvas, camera and form values.
+
+## Deployment preparation
+Added static packaging and GitHub Pages branch publishing. An inactive Actions workflow example is included for optional future use.

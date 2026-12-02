@@ -1,0 +1,3 @@
+from playwright.sync_api import sync_playwright
+with sync_playwright() as p:
+ b=p.chromium.launch();pg=b.new_page(viewport={'width':1600,'height':1000});errs=[];pg.on('pageerror',lambda e:errs.append(str(e)));pg.goto('http://127.0.0.1:8080');pg.wait_for_selector('#world-canvas');pg.wait_for_timeout(2000);pg.screenshot(path='docs/ecosystem.png');pg.get_by_role('button',name='Inside the controller').click();pg.wait_for_timeout(600);pg.screenshot(path='docs/controller.png');assert 'ESP32 DevKit' in pg.locator('#inspector').inner_text();pg.get_by_role('button',name='Simulate 1 hour').click();pg.wait_for_timeout(500);assert not errs,errs;print('3D farm, board navigation and simulation passed');b.close()
