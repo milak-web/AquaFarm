@@ -33,3 +33,14 @@ Run immersive regression with `python tests/immersive_check.py` (Playwright and 
 
 ## Languages
 Use the العربية / English button to switch languages. Arabic mirrors interface panels to right-to-left and translates scene labels, component descriptions, controls, forms and reports. The preference is stored locally. Switching does not reload the 3D scene or change crop configuration. Technical device identifiers remain unchanged. Editable crop names and growth-stage inputs retain their stored values.
+
+## Circuit workspace and phone layout
+Inside the controller now uses the official MIT-licensed Wokwi Elements drawings (version 0.48.3), bundled locally under vendor/. Drag component headers to reposition parts; wires stay attached to named pins. Remove a part with × and restore it from Components. Fit circuit shows the whole circuit; Focus part enlarges the selected part. Scroll or pinch to zoom, and drag empty space to pan. Layout changes are stored separately in localStorage and do not remove farm zones. The three potentiometers represent soil sensors; their knobs update simulated soil moisture. The OLED and indicator show the same local farm state.
+
+These are authentic Wokwi component visuals, not the Wokwi ESP32 execution engine. There is no firmware emulation or analog electrical simulation. The diagram is illustrative: real installations need a validated power supply, sensor calibration, pull-ups, appropriate motor drivers and electrical protection. The LED is a pump-command indicator, not a motor driver. HC-SR04 ECHO is illustrated with a voltage divider.
+
+On phones, Menu opens a drawer and the scene selector changes views. Details, Controls and Views open bottom sheets; Hide panels clears them so you can see the scene. Two fingers zoom the farm or circuit. Mobile uses a reduced graphics pixel ratio; circuit and soil modes suspend 3D rendering.
+
+Run the responsive/circuit checks with `python -X utf8 tests/mobile_circuit_check.py`. These tests use emulated touch viewports, not a physical handset.
+
+Wokwi Elements source and license: https://github.com/wokwi/wokwi-elements .

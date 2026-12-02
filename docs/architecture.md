@@ -23,3 +23,9 @@ world.js owns one renderer per mounted immersive view; updateWorld replaces only
 
 ## Localization
 i18n.js holds the Arabic dictionary and language preference. A scoped MutationObserver translates text and accessibility attributes after UI updates, retaining original source text in WeakMaps for English restoration. It disconnects during translation to avoid mutation loops. Form values, IDs and event bindings are untouched. Canvas labels explicitly call t(); a language event redraws textures without remounting WebGL. CSS mirrors interface panels; the farm geometry and wiring are not mirrored.
+
+## Circuit presentation and responsive shell
+circuit.js mounts official @wokwi/elements 0.48.3 custom elements from a locally vendored bundle. Component pinInfo provides wire anchor positions. Pointer gestures move component headers or pan/zoom the workspace; layout data is clamped and saved in a separate localStorage key. Potentiometers update the shared zone state through a callback; they do not execute ESP32 code. Removing a visual part does not disconnect software telemetry or change engine safety rules. This separation is explicit in the UI and README.
+mobile.js controls the navigation drawer and keyboard focus. mobile.css defines a phone scene selector and mutually exclusive bottom sheets. Desktop component descriptions remain available; mobile descriptions are initially collapsed. The 3D loop pauses in controller/soil scenes, and the scene canvas is preserved across state ticks. Font and layout localization reuse i18n.js.
+
+Wokwi Elements primary source: https://github.com/wokwi/wokwi-elements (MIT; visuals only, no functional simulator). Circuit editor behavior reference: https://docs.wokwi.com/guides/diagram-editor . Runtime and license are vendored so no CDN is needed.

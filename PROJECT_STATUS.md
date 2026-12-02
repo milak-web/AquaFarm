@@ -11,3 +11,5 @@ Immersive revision: 3D farm and controller scenes implemented and visually inspe
 GitHub release preparation: account access verified, repository name AquaFarm available. Static packaging and optional workflow example added. Repository created at https://github.com/milak-web/AquaFarm. GitHub Pages enabled from main / (root) at https://milak-web.github.io/AquaFarm/. Publishing checks are recorded in docs/testing.md. No credentials are stored in source.
 
 About section now includes direct links to the live site and GitHub repository.
+
+1.4: Official Wokwi Elements component drawings are integrated locally. This is a circuit visualization/editor connected to the software farm model, not actual ESP32 firmware execution. All displayed wires are illustrative; no claim of electrical or Wokwi firmware verification. Phone layouts have a collapsible drawer and details/control/view sheets. Circuit component layout is stored separately from farm data.

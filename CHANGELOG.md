@@ -16,3 +16,6 @@ Added Arabic/English switching with locally saved preference, RTL layouts, trans
 Added static packaging and GitHub Pages branch publishing. An inactive Actions workflow example is included for optional future use.
 
 Added live website and source repository links at the top of About AquaFarm, with Arabic labels.
+
+## 1.4.0
+Replaced simplified 3D electronics with a movable Wokwi Elements circuit workspace, pin-attached signal/power wires, component removal/restoration, local layout persistence, zoom/fit/focus and state-linked sensor knobs/OLED/indicator. Added illustrative ECHO divider and LED resistor. Rebuilt mobile navigation as a drawer and collapsible scene sheets; added phone scene selector, touch zoom, and reduced mobile rendering cost. Expanded Arabic translations.

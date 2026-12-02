@@ -8,6 +8,7 @@
     "build": "node scripts/package-pages.mjs"
   },
   "dependencies": {
+    "@wokwi/elements": "^0.48.3",
     "three": "^0.170.0"
   }
 }

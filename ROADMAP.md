@@ -9,3 +9,5 @@ Completed: Arabic and English UI with persisted preference and RTL layouts. Futu
 GitHub Pages branch publishing prepared. Track actual hosting status in PROJECT_STATUS.md.
 
 Completed: public website and repository links in About.
+
+Completed: Wokwi Elements board/sensor workspace, draggable parts and pin-attached wires, removable/restorable components, mobile drawer and collapsible panels, touch zoom and component focus. Future: validated firmware/circuit export, real electrical simulation, physical-device mobile profiling, and arbitrary pin rewiring with validation.
