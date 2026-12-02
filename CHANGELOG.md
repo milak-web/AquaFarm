@@ -14,3 +14,5 @@ Added Arabic/English switching with locally saved preference, RTL layouts, trans
 
 ## Deployment preparation
 Added static packaging and GitHub Pages branch publishing. An inactive Actions workflow example is included for optional future use.
+
+Added live website and source repository links at the top of About AquaFarm, with Arabic labels.

@@ -9,3 +9,5 @@ Immersive revision: 3D farm and controller scenes implemented and visually inspe
 1.3: Arabic language support implemented with RTL, scene labels and component explanations. English/Arabic switching persists per browser origin; no external translation service or network fonts required. User-entered profile values and export schemas are retained.
 
 GitHub release preparation: account access verified, repository name AquaFarm available. Static packaging and optional workflow example added. Repository created at https://github.com/milak-web/AquaFarm. GitHub Pages enabled from main / (root) at https://milak-web.github.io/AquaFarm/. Publishing checks are recorded in docs/testing.md. No credentials are stored in source.
+
+About section now includes direct links to the live site and GitHub repository.

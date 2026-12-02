@@ -7,3 +7,5 @@ Completed: persistent 3D renderer, damped orbit/zoom/panning, fixed camera place
 Completed: Arabic and English UI with persisted preference and RTL layouts. Future: localize downloadable report schemas and editable crop-profile vocabulary without changing stored scientific identifiers.
 
 GitHub Pages branch publishing prepared. Track actual hosting status in PROJECT_STATUS.md.
+
+Completed: public website and repository links in About.
